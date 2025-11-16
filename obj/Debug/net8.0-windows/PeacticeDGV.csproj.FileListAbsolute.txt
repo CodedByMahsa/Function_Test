@@ -1,0 +1,17 @@
+E:\c#\Pro C#\S3\PeacticeDGV\bin\Debug\net8.0-windows\PeacticeDGV.exe
+E:\c#\Pro C#\S3\PeacticeDGV\bin\Debug\net8.0-windows\PeacticeDGV.deps.json
+E:\c#\Pro C#\S3\PeacticeDGV\bin\Debug\net8.0-windows\PeacticeDGV.runtimeconfig.json
+E:\c#\Pro C#\S3\PeacticeDGV\bin\Debug\net8.0-windows\PeacticeDGV.dll
+E:\c#\Pro C#\S3\PeacticeDGV\bin\Debug\net8.0-windows\PeacticeDGV.pdb
+E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\PeacticeDGV.FrmMain.resources
+E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\PeacticeDGV.FrmPerson.resources
+E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\PeacticeDGV.csproj.GenerateResource.cache
+E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\PeacticeDGV.GeneratedMSBuildEditorConfig.editorconfig
+E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\PeacticeDGV.AssemblyInfoInputs.cache
+E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\PeacticeDGV.AssemblyInfo.cs
+E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\PeacticeDGV.csproj.CoreCompileInputs.cache
+E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\PeacticeDGV.dll
+E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\refint\PeacticeDGV.dll
+E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\PeacticeDGV.pdb
+E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\PeacticeDGV.genruntimeconfig.cache
+E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\ref\PeacticeDGV.dll
