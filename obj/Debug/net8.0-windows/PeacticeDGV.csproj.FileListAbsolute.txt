@@ -15,3 +15,4 @@ E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\refint\PeacticeDGV.dll
 E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\PeacticeDGV.pdb
 E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\PeacticeDGV.genruntimeconfig.cache
 E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\ref\PeacticeDGV.dll
+E:\c#\Pro C#\S3\PeacticeDGV\obj\Debug\net8.0-windows\PeacticeDGV.sourcelink.json

@@ -32,6 +32,7 @@
             flowLayoutPanel1 = new FlowLayoutPanel();
             btnAdd = new Button();
             btnRemove = new Button();
+            btnEdit = new Button();
             ((System.ComponentModel.ISupportInitialize)dgvPeople).BeginInit();
             flowLayoutPanel1.SuspendLayout();
             SuspendLayout();
@@ -50,6 +51,7 @@
             // 
             flowLayoutPanel1.Controls.Add(btnAdd);
             flowLayoutPanel1.Controls.Add(btnRemove);
+            flowLayoutPanel1.Controls.Add(btnEdit);
             flowLayoutPanel1.Dock = DockStyle.Top;
             flowLayoutPanel1.Location = new Point(0, 0);
             flowLayoutPanel1.Name = "flowLayoutPanel1";
@@ -78,6 +80,17 @@
             btnRemove.UseVisualStyleBackColor = true;
             btnRemove.Click += btnRemove_Click;
             // 
+            // btnEdit
+            // 
+            btnEdit.Anchor = AnchorStyles.Left;
+            btnEdit.Location = new Point(187, 3);
+            btnEdit.Name = "btnEdit";
+            btnEdit.Size = new Size(86, 51);
+            btnEdit.TabIndex = 0;
+            btnEdit.Text = "Edit";
+            btnEdit.UseVisualStyleBackColor = true;
+            btnEdit.Click += btnEdit_Click;
+            // 
             // FrmMain
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -94,10 +107,10 @@
         }
 
         #endregion
-
-        private DataGridView dgvPeople;
         private FlowLayoutPanel flowLayoutPanel1;
         private Button btnAdd;
         private Button btnRemove;
+        private Button btnEdit;
+        public DataGridView dgvPeople;
     }
 }

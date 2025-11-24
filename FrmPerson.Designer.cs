@@ -38,6 +38,7 @@
             rdBtnFeamle = new RadioButton();
             rdBtnMale = new RadioButton();
             btnInsert = new Button();
+            btnUpdate = new Button();
             SuspendLayout();
             // 
             // txtFName
@@ -138,7 +139,7 @@
             // btnInsert
             // 
             btnInsert.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnInsert.Location = new Point(151, 396);
+            btnInsert.Location = new Point(76, 393);
             btnInsert.Name = "btnInsert";
             btnInsert.Size = new Size(113, 52);
             btnInsert.TabIndex = 3;
@@ -146,11 +147,23 @@
             btnInsert.UseVisualStyleBackColor = true;
             btnInsert.Click += btnInsert_Click;
             // 
+            // btnUpdate
+            // 
+            btnUpdate.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnUpdate.Location = new Point(232, 393);
+            btnUpdate.Name = "btnUpdate";
+            btnUpdate.Size = new Size(113, 52);
+            btnUpdate.TabIndex = 3;
+            btnUpdate.Text = "Update";
+            btnUpdate.UseVisualStyleBackColor = true;
+            btnUpdate.Click += btnUpdate_Click;
+            // 
             // FrmPerson
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(435, 488);
+            Controls.Add(btnUpdate);
             Controls.Add(btnInsert);
             Controls.Add(rdBtnMale);
             Controls.Add(rdBtnFeamle);
@@ -168,16 +181,16 @@
         }
 
         #endregion
-
-        private TextBox txtFName;
-        private TextBox txtLName;
-        private TextBox txtNCode;
         private Label label1;
         private Label label2;
         private Label label3;
         private Label label4;
-        private RadioButton rdBtnFeamle;
-        private RadioButton rdBtnMale;
-        private Button btnInsert;
+        public Button btnUpdate;
+        public Button btnInsert;
+        public TextBox txtFName;
+        public TextBox txtLName;
+        public TextBox txtNCode;
+        public RadioButton rdBtnFeamle;
+        public RadioButton rdBtnMale;
     }
 }

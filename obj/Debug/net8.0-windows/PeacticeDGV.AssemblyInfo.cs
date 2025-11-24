@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PeacticeDGV")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8714723bf4856bd92328aa5695f58eae6cc4efdb")]
 [assembly: System.Reflection.AssemblyProductAttribute("PeacticeDGV")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PeacticeDGV")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
